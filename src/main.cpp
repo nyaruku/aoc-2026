@@ -1,9 +1,7 @@
 #include <iostream>
-
 #include "days/one/one.h"
 
-int main()
-{
-    std::cout << "Hello World\n";
+int main() {
+    days::one::exec();
     return 0;
 }

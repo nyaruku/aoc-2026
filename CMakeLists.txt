@@ -13,6 +13,8 @@ set(BASE_LIB_PATH "${CMAKE_SOURCE_DIR}/src/libs")
 # STATIC LIB, you are a stupid fuck if u dont
 option(USE_STATIC_LIB "Use static library" ON)
 
+file(COPY "${CMAKE_SOURCE_DIR}/src/inputs" DESTINATION ${CMAKE_CURRENT_BINARY_DIR})
+
 # Add the include directories for the project
 include_directories(${BASE_INCLUDE_PATH} ${BUILD_INCLUDE_PATH})
 
