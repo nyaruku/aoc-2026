@@ -55,10 +55,14 @@ namespace days::one {
             count++;
         }
         quickSort(result, 0, result.size()-1);
+        std::reverse(result.begin(), result.end()); 
+        for (size_t idx = 0; idx < 3; idx++) {
+            std::cout << result[idx].count << ": " << result[idx].value << "\n";
+        }
         std::cout << "Result: " << (
-            std::stoi(result[result.size()-1].value)
-            * std::stoi(result[result.size()-2].value)
-            * std::stoi(result[result.size()-3].value)
+            std::stoi(result[0].value)
+            * std::stoi(result[1].value)
+            * std::stoi(result[2].value)
         ) << "\n";
     }
 }
